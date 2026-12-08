@@ -55,7 +55,7 @@ L.push('> 由 `npm run handoff` 自动生成。请先读完本文件再动手，
 L.push('')
 L.push('## 项目')
 L.push('')
-L.push('- 路径：`/home/zhengyz/文档/Vplayer`')
+L.push('- 路径：`<项目目录>`（本机克隆位置，以实际为准；交接执行前用 `pwd` 确认在仓库根）')
 L.push('- 技术栈：Electron 33 + React 18 + Vite 6 + Tailwind 3 + electron-builder 25')
 L.push('- 形态：极简视频播放器，本地/网址/局域网 SMB 三源，中英双语，差量升级；编解码组件可选')
 L.push('- 版本：见 `package.json` 的 `version`')
